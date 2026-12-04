@@ -1120,31 +1120,310 @@ button:focus-visible {
 }
 
 @media (max-width: 720px) {
+  .container {
+    padding: 0 12px;
+  }
+
+  .start-layout {
+    padding-top: 16px;
+    padding-bottom: 32px;
+    gap: 16px;
+  }
+
   .hero-card,
   .question-card,
   .between-card,
   .results-hero {
-    padding: 22px 18px;
+    padding: 18px 15px;
+    border-radius: 16px;
+  }
+
+  .eyebrow {
+    font-size: 0.73rem;
+    padding: 4px 10px;
+    margin-bottom: 10px;
+  }
+
+  .hero-title {
+    font-size: 1.24rem;
+    line-height: 1.25;
+    margin-bottom: 8px;
+  }
+
+  .hero-subtitle {
+    font-size: 0.85rem;
+    line-height: 1.45;
+    margin-bottom: 18px;
+  }
+
+  .section-label {
+    font-size: 0.78rem;
+    margin-bottom: 8px;
   }
 
   .mode-grid {
     grid-template-columns: 1fr;
+    gap: 10px;
+    margin-bottom: 18px;
   }
 
-  .stats-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  .mode-card {
+    padding: 13px 14px;
+    gap: 5px;
+  }
+
+  .mode-card-header {
+    margin-bottom: 2px;
+  }
+
+  .mode-icon {
+    width: 32px;
+    height: 32px;
+  }
+
+  .mode-badge {
+    font-size: 0.7rem;
+    padding: 2px 8px;
+  }
+
+  .mode-title {
+    font-size: 0.94rem;
+  }
+
+  .mode-desc {
+    font-size: 0.81rem;
+    line-height: 1.42;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .btn-lg {
+    width: 100%;
+    padding: 12px 16px;
+    font-size: 0.92rem;
+  }
+
+  .hero-meta {
+    justify-content: center;
+    font-size: 0.78rem;
+  }
+
+  .history-card {
+    padding: 16px 14px;
+  }
+
+  .history-item {
+    font-size: 0.8rem;
+    padding: 9px 11px;
+  }
+
+  /* Quiz mobile typography */
+  .quiz-topbar-inner {
+    padding-top: 9px;
+    padding-bottom: 9px;
+  }
+
+  .progress-counter {
+    font-size: 0.84rem;
+  }
+
+  .mode-pill {
+    font-size: 0.72rem;
+    padding: 2px 8px;
+  }
+
+  .quiz-main {
+    padding-top: 14px;
+    padding-bottom: 28px;
+  }
+
+  .question-card-top {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+
+  .article-source-box {
+    padding: 8px 11px;
+  }
+
+  .article-source-label {
+    font-size: 0.68rem;
+  }
+
+  .article-source-title {
+    font-size: 0.82rem;
+    line-height: 1.32;
+  }
+
+  .article-source-authors {
+    font-size: 0.73rem;
+  }
+
+  .timer-badge {
+    align-self: flex-end;
+    font-size: 0.84rem;
+    padding: 4px 10px;
+  }
+
+  .phase-bar-track {
+    margin-bottom: 14px;
+    height: 6px;
+  }
+
+  .question-stem {
+    font-size: 0.98rem;
+    line-height: 1.42;
+    margin-bottom: 16px;
+  }
+
+  .reading-notice {
+    padding: 12px 14px;
+    gap: 10px;
+    font-size: 0.84rem;
+  }
+
+  .reading-notice p {
+    font-size: 0.8rem;
+  }
+
+  .options-stack {
+    gap: 9px;
+  }
+
+  .option-btn {
+    padding: 11px 12px;
+    gap: 10px;
+  }
+
+  .option-letter {
+    width: 26px;
+    height: 26px;
+    font-size: 0.8rem;
+    border-radius: 7px;
+  }
+
+  .option-text {
+    font-size: 0.85rem;
+    line-height: 1.42;
   }
 
   .keyboard-hint {
     display: none;
   }
 
-  .question-card-top {
-    flex-direction: column;
-    align-items: stretch;
+  .between-title {
+    font-size: 1.1rem;
   }
 
-  .timer-badge {
-    align-self: flex-end;
+  .between-subtitle {
+    font-size: 0.84rem;
+  }
+
+  /* Results mobile typography */
+  .results-layout {
+    padding-top: 16px;
+    padding-bottom: 36px;
+    gap: 18px;
+  }
+
+  .results-hero {
+    gap: 18px;
+  }
+
+  .results-hero-top {
+    justify-content: center;
+    text-align: center;
+    gap: 14px;
+  }
+
+  .score-ring-wrap {
+    width: 104px;
+    height: 104px;
+  }
+
+  .score-pct {
+    font-size: 1.3rem;
+  }
+
+  .score-frac {
+    font-size: 0.76rem;
+  }
+
+  .results-title {
+    font-size: 1.25rem;
+  }
+
+  .results-subtitle {
+    font-size: 0.85rem;
+    margin-bottom: 14px;
+  }
+
+  .results-actions {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .results-actions .btn {
+    width: 100%;
+    font-size: 0.88rem;
+    padding: 10px 14px;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+  }
+
+  .stat-box {
+    padding: 11px 12px;
+  }
+
+  .stat-value {
+    font-size: 1.2rem;
+  }
+
+  .stat-label {
+    font-size: 0.74rem;
+  }
+
+  .review-header h2 {
+    font-size: 1.05rem;
+  }
+
+  .filter-tabs {
+    width: 100%;
+  }
+
+  .filter-tab {
+    flex: 1;
+    font-size: 0.76rem;
+    padding: 6px 6px;
+  }
+
+  .review-card {
+    padding: 15px 14px;
+    gap: 10px;
+  }
+
+  .review-question {
+    font-size: 0.92rem;
+    line-height: 1.4;
+  }
+
+  .answer-box,
+  .justification-box {
+    font-size: 0.82rem;
+    padding: 10px 12px;
+  }
+
+  .reference-line {
+    font-size: 0.72rem;
+    overflow-wrap: anywhere;
   }
 }
